@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.txt
+!app.py
+!serving/
+!serving/*.py
+!models/
+!models/*.joblib
+!models/*.keras
+!models/*.json

@@ -1,0 +1,11 @@
+{
+  "size": [
+    28,
+    28
+  ],
+  "labels": [
+    "circle",
+    "square",
+    "triangle"
+  ]
+}

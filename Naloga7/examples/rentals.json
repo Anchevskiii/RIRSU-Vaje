@@ -1,0 +1,47 @@
+[
+  {
+    "date":"01\/12\/2017",
+    "hour":8,
+    "temperature":-7.6,
+    "humidity":37,
+    "wind_speed":1.1,
+    "visibility":2000,
+    "dew_point_temperature":-19.8,
+    "solar_radiation":0.01,
+    "rainfall":0.0,
+    "snowfall":0.0,
+    "seasons":"Winter",
+    "holiday":"No Holiday",
+    "work_hours":"Yes"
+  },
+  {
+    "date":"01\/06\/2018",
+    "hour":17,
+    "temperature":29.2,
+    "humidity":35,
+    "wind_speed":4.3,
+    "visibility":1967,
+    "dew_point_temperature":12.1,
+    "solar_radiation":1.87,
+    "rainfall":0.0,
+    "snowfall":0.0,
+    "seasons":"Summer",
+    "holiday":"No Holiday",
+    "work_hours":"Yes"
+  },
+  {
+    "date":"19\/03\/2018",
+    "hour":2,
+    "temperature":6.6,
+    "humidity":86,
+    "wind_speed":0.6,
+    "visibility":416,
+    "dew_point_temperature":null,
+    "solar_radiation":0.0,
+    "rainfall":0.0,
+    "snowfall":0.0,
+    "seasons":"Spring",
+    "holiday":"No Holiday",
+    "work_hours":"Yes"
+  }
+]
